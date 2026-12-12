@@ -169,6 +169,18 @@ footer small{color:var(--muted);font-size:12.5px;line-height:1.6}
 .bh-embed.fallback>div:not(.bh-fallback){display:none}
 </style>
 <!--archivio-css--><style>.arch{position:relative;margin-left:22px}.arch summary{list-style:none;white-space:nowrap;cursor:pointer;font-size:14.5px;color:var(--ink);opacity:.85}.arch summary::-webkit-details-marker{display:none}.arch summary::after{content:' ▾';font-size:11px}.arch[open] summary{opacity:1}.arch-m{position:absolute;right:0;top:calc(100% + 12px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(22,38,61,.14);padding:6px;min-width:210px;z-index:20}.arch-m a{display:block;margin:0;padding:10px 12px;border-radius:8px;color:var(--ink);opacity:1;font-size:14.5px;white-space:nowrap}.arch-m a:hover{background:var(--soft)}.arch-m a.all{border-top:1px solid var(--line);margin-top:4px;border-radius:0 0 8px 8px;color:var(--muted);font-size:13.5px}@media(max-width:640px){.logo .word{font-size:20px}.arch{margin-left:0;margin-right:12px}nav .arch-m a{display:block}.arch-m{right:-90px}}</style><script>document.addEventListener('click',e=>{document.querySelectorAll('details.arch[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})})</script><!--/archivio-css-->
+<style>nav a.cta{white-space:nowrap}@media(max-width:400px){nav a.cta{padding:8px 11px;font-size:13.5px;margin-left:12px}nav .arch summary{font-size:13.5px}.logo{gap:6px;margin-right:10px}}</style>
+<style>
+.hero .free{display:inline-block;margin-top:10px;color:#FFC93C;font-weight:700;font-size:1.08em}
+ul.ticks{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:16px;font-weight:600;color:#fff}
+ul.ticks li:before{content:"✓ ";color:#FFC93C;font-weight:800}
+.faq{padding:56px 0 20px}.faq .wrap{max-width:640px}
+.faq details{background:#fff;border:1px solid #e3e7ee;border-radius:12px;padding:14px 18px;margin:0 0 10px}
+.faq summary{font-weight:700;color:#13233d;font-size:17px;cursor:pointer}.faq details p{margin:8px 0 0;color:#44526b}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:#FFC93C;color:#13233d;text-align:center;padding:14px;border-radius:999px;font-size:16px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25);display:none}
+@media(max-width:640px){.stickybar.on{display:block}}
+@media(max-width:400px){.bh-embed{margin-left:-10px!important;margin-right:-10px!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -188,7 +200,7 @@ footer small{color:var(--muted);font-size:12.5px;line-height:1.6}
       <a href="#metodo">Il metodo</a>
       <a href="#contatti">Contatti</a>
       <!--archivio--><details class="arch"><summary>Archivio</summary><div class="arch-m"><a href="archivio-numero-7.html">Numero 7 · 7 dicembre</a><a href="archivio-numero-6.html">Numero 6 · 30 novembre</a><a href="archivio-numero-5.html">Numero 5 · 23 novembre</a><a href="archivio-numero-4.html">Numero 4 · 16 novembre</a><a href="archivio-numero-3.html">Numero 3 · 9 novembre</a><a href="archivio-numero-2.html">Numero 2 · 2 novembre</a><a href="archivio-numero-1.html">Numero 1 · 26 ottobre</a><a class="all" href="archivio.html">Tutti i numeri</a></div></details><!--/archivio-->
-      <a class="cta" href="#iscriviti">Iscriviti</a>
+      <a class="cta" href="#iscriviti">Iscriviti gratis</a>
     </nav>
   </div>
 </header>
@@ -198,9 +210,9 @@ footer small{color:var(--muted);font-size:12.5px;line-height:1.6}
   <div class="in">
     <span class="kick">Numero 8 — in arrivo lunedì 14 dicembre</span>
     <h1>Buone notizie.<br>Buona luce.</h1>
-    <p class="sub">Ogni lunedì, cinque minuti di storie vere che fanno bene, da tutto il mondo, <b>verificate una per una</b>.</p>
+    <p class="sub">Ogni lunedì, cinque minuti di storie vere che fanno bene, da tutto il mondo, <b>verificate una per una</b>.<br><span class="free">Gratis, basta la tua email.</span></p>
     <div class="bh-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="6dc48978-a705-4f5b-9cf0-eadd3475f4ca"></script><div class="bh-fallback" hidden><a class="bh-btn" href="https://subscribe-forms.beehiiv.com/v3/forms/50bc8902-d72d-435a-9a55-a14037c3e45b?referrer=https%253A%252F%252Fbuonaluce.it%252F">Iscriviti</a></div></div>
-    <p class="note">Gratis · ogni lunedì · ti disiscrivi in un clic<br>Iscrivendoti accetti l'<a href="privacy.html">informativa privacy</a></p>
+    <ul class="ticks"><li>Gratis</li><li>Solo l'email</li><li>Ti cancelli quando vuoi</li></ul><p class="note">Iscrivendoti accetti l'<a href="privacy.html">informativa privacy</a></p>
   </div>
   <svg class="sun-bottom" viewBox="0 0 720 190" aria-hidden="true">
     <circle cx="360" cy="190" r="130" fill="#FFC93C"/>
@@ -271,12 +283,18 @@ footer small{color:var(--muted);font-size:12.5px;line-height:1.6}
   </div>
 </section>
 
+<section class="faq" aria-labelledby="t-faq"><div class="wrap"><h2 class="sec" id="t-faq">Domande veloci</h2>
+<details open><summary>Quanto costa?</summary><p>Niente. Buonaluce è gratis, e resta gratis.</p></details>
+<details open><summary>Cosa mi chiedete?</summary><p>Solo l'indirizzo email. Nient'altro.</p></details>
+<details open><summary>E se poi non mi piace?</summary><p>In fondo a ogni email c'è "disiscriviti": un clic e non ricevi più nulla.</p></details>
+</div></section>
+
 <section class="final" aria-labelledby="t-final">
   <div class="wrap">
     <h2 id="t-final">Pronti per lunedì?</h2>
-    <p class="lead">Cinque minuti di storie vere che fanno bene, nella tua casella ogni lunedì.</p>
+    <p class="lead">Cinque minuti di storie vere che fanno bene, nella tua casella ogni lunedì. <b>Gratis.</b></p>
     <div class="bh-embed"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="6dc48978-a705-4f5b-9cf0-eadd3475f4ca"></script><div class="bh-fallback" hidden><a class="bh-btn" href="https://subscribe-forms.beehiiv.com/v3/forms/50bc8902-d72d-435a-9a55-a14037c3e45b?referrer=https%253A%252F%252Fbuonaluce.it%252F">Iscriviti</a></div></div>
-    <p class="note">Gratis · ogni lunedì · ti disiscrivi in un clic<br>Iscrivendoti accetti l'<a href="privacy.html">informativa privacy</a></p>
+    <ul class="ticks"><li>Gratis</li><li>Solo l'email</li><li>Ti cancelli quando vuoi</li></ul><p class="note">Iscrivendoti accetti l'<a href="privacy.html">informativa privacy</a></p>
   </div>
 </section>
 </main>
@@ -307,5 +325,7 @@ footer small{color:var(--muted);font-size:12.5px;line-height:1.6}
 setTimeout(function(){if(ok)return;document.querySelectorAll('.bh-embed').forEach(function(el){el.classList.add('fallback');var f=el.querySelector('.bh-fallback');if(f)f.hidden=false})},4000)})();
 </script>
 <script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+<a class="stickybar" href="#iscriviti" aria-hidden="true" tabindex="-1">Ricevila <b>gratis</b> ogni lunedì →</a>
+<script>(function(){var b=document.querySelector(".stickybar"),h=document.querySelector(".hero"),f=document.querySelector(".final");function u(){b.classList.toggle("on",h.getBoundingClientRect().bottom<0&&f.getBoundingClientRect().top>innerHeight-80)}addEventListener("scroll",u,{passive:true});u()})()</script>
 </body>
 </html>
